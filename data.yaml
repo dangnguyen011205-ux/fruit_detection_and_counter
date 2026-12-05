@@ -1,0 +1,11 @@
+names:
+- Apple
+- Banana
+- Grape
+- Orange
+- Pineapple
+- Watermelon
+nc: 6
+test: d:/xu_ly_anh/fruit_detection_and_counter/test/images
+train: d:/xu_ly_anh/fruit_detection_and_counter/train/images
+val: d:/xu_ly_anh/fruit_detection_and_counter/valid/images

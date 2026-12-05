@@ -1,0 +1,27 @@
+# Dataset (large image folders)
+Fruits-detection/
+train/
+valid/
+test/
+
+# Training outputs & model weights
+runs/
+*.pt
+
+# Logs & temporary outputs
+cli.log
+test_output.jpg
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
